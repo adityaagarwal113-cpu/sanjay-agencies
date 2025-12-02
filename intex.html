@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanjay Agencies - Wholesale FMCG</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .hero-pattern {
+            background-color: #f3f4f6;
+            background-image: radial-gradient(#2563eb 0.5px, transparent 0.5px), radial-gradient(#2563eb 0.5px, #f3f4f6 0.5px);
+            background-size: 20px 20px;
+            background-position: 0 0, 10px 10px;
+            opacity: 1;
+        }
+        .animate-fade-in { animation: fadeIn 0.5s ease-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center gap-2">
+                    <i data-lucide="store" class="h-8 w-8 text-blue-600"></i>
+                    <span class="font-bold text-xl tracking-tight text-blue-900">Sanjay Agencies</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-slate-600 hover:text-blue-600 font-medium">Home</a>
+                    <a href="#products" class="text-slate-600 hover:text-blue-600 font-medium">Products</a>
+                    <a href="#about" class="text-slate-600 hover:text-blue-600 font-medium">About Us</a>
+                    <a href="#contact" class="text-slate-600 hover:text-blue-600 font-medium">Contact</a>
+                </div>
+                <button onclick="toggleCart()" class="relative p-2 text-slate-600 hover:text-blue-600 transition">
+                    <i data-lucide="shopping-cart" class="h-6 w-6"></i>
+                    <span id="cart-count" class="absolute top-0 right-0 inline-flex items-center justify-center px-2 py-1 text-xs font-bold leading-none text-white transform translate-x-1/4 -translate-y-1/4 bg-red-600 rounded-full hidden">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div id="home" class="hero-pattern relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
+            <div class="text-center">
+                <h1 class="text-4xl tracking-tight font-extrabold text-slate-900 sm:text-5xl md:text-6xl">
+                    <span class="block">Your Trusted Semi-Wholesaler</span>
+                    <span class="block text-blue-600">For Premium FMCG Products</span>
+                </h1>
+                <p class="mt-3 max-w-md mx-auto text-base text-slate-500 sm:text-lg md:mt-5 md:text-xl md:max-w-3xl">
+                    Best rates on Biscuits, Soaps, Shampoos, and Daily Essentials. We serve retailers, offices, and bulk buyers with pride.
+                </p>
+                <div class="mt-5 max-w-md mx-auto sm:flex sm:justify-center md:mt-8">
+                    <div class="rounded-md shadow">
+                        <a href="#products" class="w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-blue-600 hover:bg-blue-700 md:py-4 md:text-lg md:px-10">
+                            View Catalog
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Stats / Features -->
+    <div class="bg-white py-12 border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 gap-8 sm:grid-cols-3 text-center">
+                <div class="p-4">
+                    <div class="mx-auto flex items-center justify-center h-12 w-12 rounded-full bg-blue-100 text-blue-600 mb-4">
+                        <i data-lucide="percent"></i>
+                    </div>
+                    <h3 class="text-lg font-medium text-slate-900">Wholesale Rates</h3>
+                    <p class="mt-2 text-slate-500">Competitive margins for shopkeepers and bulk buyers.</p>
+                </div>
+                <div class="p-4">
+                    <div class="mx-auto flex items-center justify-center h-12 w-12 rounded-full bg-blue-100 text-blue-600 mb-4">
+                        <i data-lucide="truck"></i>
+                    </div>
+                    <h3 class="text-lg font-medium text-slate-900">Reliable Supply</h3>
+                    <p class="mt-2 text-slate-500">Consistent stock availability for your business needs.</p>
+                </div>
+                <div class="p-4">
+                    <div class="mx-auto flex items-center justify-center h-12 w-12 rounded-full bg-blue-100 text-blue-600 mb-4">
+                        <i data-lucide="check-circle"></i>
+                    </div>
+                    <h3 class="text-lg font-medium text-slate-900">Quality Assured</h3>
+                    <p class="mt-2 text-slate-500">100% genuine products from top brands.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Catalog -->
+    <div id="products" class="py-16 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-extrabold tracking-tight text-slate-900">Our Product Categories</h2>
+                <p class="mt-4 max-w-2xl text-xl text-slate-500 mx-auto">Select items to add to your bulk enquiry list.</p>
+            </div>
+
+            <!-- Category Filter Buttons -->
+            <div class="flex justify-center gap-4 mb-10 flex-wrap">
+                <button onclick="filterProducts('all')" class="px-6 py-2 rounded-full bg-blue-600 text-white hover:bg-blue-700 transition shadow-sm filter-btn ring-2 ring-offset-2 ring-blue-600">All</button>
+                <button onclick="filterProducts('biscuit')" class="px-6 py-2 rounded-full bg-white text-slate-600 hover:bg-slate-100 transition shadow-sm filter-btn">Biscuits</button>
+                <button onclick="filterProducts('soap')" class="px-6 py-2 rounded-full bg-white text-slate-600 hover:bg-slate-100 transition shadow-sm filter-btn">Soaps</button>
+                <button onclick="filterProducts('shampoo')" class="px-6 py-2 rounded-full bg-white text-slate-600 hover:bg-slate-100 transition shadow-sm filter-btn">Shampoo</button>
+            </div>
+
+            <!-- Grid -->
+            <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Products inserted by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <div id="about" class="py-16 bg-white border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center">
+                <h2 class="text-base text-blue-600 font-semibold tracking-wide uppercase">About Us</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-slate-900 sm:text-4xl">Sanjay Agencies</p>
+                <p class="mt-4 max-w-2xl text-xl text-slate-500 lg:mx-auto">
+                    Established with a vision to streamline the supply chain for local retailers, Sanjay Agencies is your partner in growth. We specialize in semi-wholesale distribution of fast-moving consumer goods, ensuring you get the best margin and freshest stock.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <div id="contact" class="bg-slate-900 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 lg:grid lg:grid-cols-2 lg:gap-8 items-center">
+            <div>
+                <h2 class="text-3xl font-extrabold text-white sm:text-4xl">Contact Us</h2>
+                <p class="mt-4 text-lg text-slate-300">Ready to place an order or discuss partnership? Reach out to us directly.</p>
+                <div class="mt-8 space-y-4">
+                    <div class="flex items-center">
+                        <i data-lucide="phone" class="h-6 w-6 text-blue-400 mr-3"></i>
+                        <span class="text-white">+91 98765 43210</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i data-lucide="mail" class="h-6 w-6 text-blue-400 mr-3"></i>
+                        <span class="text-white">orders@sanjayagencies.com</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i data-lucide="map-pin" class="h-6 w-6 text-blue-400 mr-3"></i>
+                        <span class="text-white">Shop No. 12, Main Market, City Center</span>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-10 lg:mt-0 bg-white rounded-lg p-8 shadow-lg">
+                <form onsubmit="event.preventDefault(); alert('Thank you! This is a demo form. Please use the Cart to send orders via WhatsApp.');">
+                    <div class="mb-4">
+                        <label class="block text-sm font-medium text-slate-700">Shop Name</label>
+                        <input type="text" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 sm:text-sm p-2 border" placeholder="Your Shop Name">
+                    </div>
+                    <div class="mb-4">
+                        <label class="block text-sm font-medium text-slate-700">Message</label>
+                        <textarea rows="3" class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 sm:text-sm p-2 border"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-blue-600 text-white py-2 px-4 rounded-md hover:bg-blue-700">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 py-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 text-center text-slate-400">
+            <p>&copy; 2024 Sanjay Agencies. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div id="cart-modal" class="fixed inset-0 z-[60] hidden" aria-labelledby="modal-title" role="dialog" aria-modal="true">
+        <div class="fixed inset-0 bg-slate-900 bg-opacity-75 transition-opacity backdrop-blur-sm" onclick="toggleCart()"></div>
+        <div class="fixed inset-y-0 right-0 z-10 w-full max-w-md bg-white shadow-xl flex flex-col transform transition-transform duration-300 translate-x-full" id="cart-panel">
+            <div class="flex items-center justify-between px-4 py-6 border-b border-slate-200">
+                <h2 class="text-lg font-medium text-slate-900">Your Enquiry List</h2>
+                <button onclick="toggleCart()" class="text-slate-400 hover:text-slate-500">
+                    <i data-lucide="x" class="h-6 w-6"></i>
+                </button>
+            </div>
+            <div class="flex-1 overflow-y-auto p-4" id="cart-items">
+                <!-- Cart items go here -->
+                <p class="text-center text-slate-500 mt-10">Your list is empty.</p>
+            </div>
+            <div class="border-t border-slate-200 p-4">
+                <p class="text-sm text-slate-500 mb-4 text-center">We will contact you to confirm prices and delivery.</p>
+                <button onclick="checkoutWhatsApp()" class="w-full flex justify-center items-center px-6 py-3 border border-transparent rounded-md shadow-sm text-base font-medium text-white bg-green-600 hover:bg-green-700">
+                    <i data-lucide="message-circle" class="mr-2 h-5 w-5"></i>
+                    Send Order on WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Initialize Icons
+        lucide.createIcons();
+
+        // Product Data
+        const products = [
+            { id: 1, name: "Glucose Biscuits", category: "biscuit", price: "₹50 / box", desc: "Standard pack, 24 packets/box", color: "bg-amber-100" },
+            { id: 2, name: "Cream Crackers", category: "biscuit", price: "₹120 / box", desc: "Salty crisp, 12 packets/box", color: "bg-amber-100" },
+            { id: 3, name: "Marie Gold", category: "biscuit", price: "₹90 / box", desc: "Tea time favorite, 20 packets/box", color: "bg-amber-100" },
+            { id: 4, name: "Rose Soap", category: "soap", price: "₹240 / doz", desc: "Floral fragrance, 125g bars", color: "bg-rose-100" },
+            { id: 5, name: "Lemon Fresh Soap", category: "soap", price: "₹200 / doz", desc: "Citrus burst, 100g bars", color: "bg-lime-100" },
+            { id: 6, name: "Sandalwood Soap", category: "soap", price: "₹300 / doz", desc: "Premium grade, 150g bars", color: "bg-orange-100" },
+            { id: 7, name: "Silk Shampoo", category: "shampoo", price: "₹800 / crate", desc: "180ml bottles, 24 pcs", color: "bg-purple-100" },
+            { id: 8, name: "Anti-Dandruff", category: "shampoo", price: "₹950 / crate", desc: "200ml bottles, 24 pcs", color: "bg-blue-100" },
+            { id: 9, name: "Herbal Shampoo", category: "shampoo", price: "₹750 / crate", desc: "Aloe vera extract, 12 pcs", color: "bg-green-100" },
+        ];
+
+        let cart = [];
+
+        // Render Products
+        function renderProducts(filter = 'all') {
+            const grid = document.getElementById('product-grid');
+            grid.innerHTML = '';
+            
+            const filtered = filter === 'all' ? products : products.filter(p => p.category === filter);
+
+            filtered.forEach(p => {
+                const card = document.createElement('div');
+                card.className = 'group relative bg-white border border-slate-200 rounded-lg flex flex-col overflow-hidden hover:shadow-lg transition animate-fade-in';
+                card.innerHTML = `
+                    <div class="aspect-w-3 aspect-h-2 ${p.color} sm:aspect-none sm:h-48 flex items-center justify-center">
+                        <i data-lucide="${getIcon(p.category)}" class="h-16 w-16 text-slate-400/50"></i>
+                    </div>
+                    <div class="flex-1 p-4 space-y-2 flex flex-col">
+                        <h3 class="text-lg font-medium text-slate-900">${p.name}</h3>
+                        <p class="text-sm text-slate-500">${p.desc}</p>
+                        <div class="flex-1 flex items-end justify-between mt-4">
+                            <p class="text-base font-medium text-blue-600">${p.price}</p>
+                            <button onclick="addToCart(${p.id})" class="inline-flex items-center px-3 py-1.5 border border-transparent text-xs font-medium rounded-full shadow-sm text-white bg-blue-600 hover:bg-blue-700 focus:outline-none">
+                                Add to List
+                            </button>
+                        </div>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+            lucide.createIcons();
+        }
+
+        function getIcon(cat) {
+            if(cat === 'biscuit') return 'cookie';
+            if(cat === 'soap') return 'sparkles';
+            if(cat === 'shampoo') return 'droplet';
+            return 'package';
+        }
+
+        // Cart Logic
+        function addToCart(id) {
+            const product = products.find(p => p.id === id);
+            const existing = cart.find(i => i.id === id);
+            if(existing) {
+                existing.qty++;
+            } else {
+                cart.push({...product, qty: 1});
+            }
+            updateCartUI();
+            // Show feedback
+            const btn = event.target;
+            const originalText = btn.innerText;
+            btn.innerText = "Added!";
+            btn.classList.add('bg-green-600');
+            setTimeout(() => {
+                btn.innerText = originalText;
+                btn.classList.remove('bg-green-600');
+            }, 1000);
+        }
+
+        function removeFromCart(id) {
+            cart = cart.filter(i => i.id !== id);
+            updateCartUI();
+        }
+
+        function updateCartUI() {
+            const countBadge = document.getElementById('cart-count');
+            const itemsContainer = document.getElementById('cart-items');
+            
+            // Update Badge
+            const totalQty = cart.reduce((sum, i) => sum + i.qty, 0);
+            if(totalQty > 0) {
+                countBadge.innerText = totalQty;
+                countBadge.classList.remove('hidden');
+            } else {
+                countBadge.classList.add('hidden');
+            }
+
+            // Update List
+            if(cart.length === 0) {
+                itemsContainer.innerHTML = '<p class="text-center text-slate-500 mt-10">Your list is empty.</p>';
+                return;
+            }
+
+            itemsContainer.innerHTML = cart.map(item => `
+                <div class="flex py-4 border-b border-slate-100 last:border-0">
+                    <div class="flex-1">
+                        <h3 class="text-sm font-medium text-slate-900">${item.name}</h3>
+                        <p class="text-xs text-slate-500">${item.price}</p>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span class="text-sm font-medium">Qty: ${item.qty}</span>
+                        <button onclick="removeFromCart(${item.id})" class="text-red-500 hover:text-red-700">
+                            <i data-lucide="trash-2" class="h-4 w-4"></i>
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+            lucide.createIcons();
+        }
+
+        function toggleCart() {
+            const modal = document.getElementById('cart-modal');
+            const panel = document.getElementById('cart-panel');
+            
+            if(modal.classList.contains('hidden')) {
+                modal.classList.remove('hidden');
+                setTimeout(() => panel.classList.remove('translate-x-full'), 10);
+            } else {
+                panel.classList.add('translate-x-full');
+                setTimeout(() => modal.classList.add('hidden'), 300);
+            }
+        }
+
+        function checkoutWhatsApp() {
+            if(cart.length === 0) {
+                alert("Please add items first!");
+                return;
+            }
+            
+            // REPLACE THIS NUMBER WITH YOUR OWN WHATSAPP NUMBER
+            const phoneNumber = "919876543210"; 
+            
+            let message = "Hello Sanjay Agencies, I am interested in ordering:\n\n";
+            cart.forEach(item => {
+                message += `- ${item.name} (Qty: ${item.qty})\n`;
+            });
+            message += "\nPlease confirm availability and total price.";
+            
+            const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank');
+        }
+
+        function filterProducts(cat) {
+            // Update buttons
+            const buttons = document.querySelectorAll('.filter-btn');
+            buttons.forEach(btn => {
+                if(btn.innerText.toLowerCase().includes(cat === 'all' ? 'all' : cat)) {
+                    btn.classList.remove('bg-white', 'text-slate-600');
+                    btn.classList.add('bg-blue-600', 'text-white', 'ring-2', 'ring-offset-2', 'ring-blue-600');
+                } else {
+                    btn.classList.add('bg-white', 'text-slate-600');
+                    btn.classList.remove('bg-blue-600', 'text-white', 'ring-2', 'ring-offset-2', 'ring-blue-600');
+                }
+            });
+            renderProducts(cat);
+        }
+
+        // Init
+        renderProducts();
+    </script>
+</body>
+</html>
